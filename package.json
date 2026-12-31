@@ -1,0 +1,9 @@
+{
+  "name": "natural-chinese-skill",
+  "version": "2.0.0",
+  "private": true,
+  "description": "写自然、清楚的简体中文",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "pi": {"skills": ["./skills"]}
+}
